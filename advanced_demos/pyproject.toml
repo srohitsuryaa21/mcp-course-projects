@@ -1,0 +1,10 @@
+[project]
+name = "mcp-advanced-demos"
+version = "0.1.0"
+description = "Small runnable demos of the topics in the MCP Advanced Topics course"
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "anthropic>=0.51.0,<1",
+    "mcp[cli]>=1.30.0,<2",
+    "python-dotenv>=1.1.0",
+]
