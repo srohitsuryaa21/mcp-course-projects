@@ -2,10 +2,10 @@
 
 Hands-on work for Anthropic's two Model Context Protocol (MCP) courses. MCP is a standard way to connect AI apps like Claude to outside tools and data.
 
-| Course | Folder | What it is |
+| Course | Certificate | Project |
 |---|---|---|
-| [Introduction to Model Context Protocol](https://anthropic.skilljar.com/introduction-to-model-context-protocol) | [`cli_project`](cli_project) | A command-line chat app with its own MCP server and client |
-| [Model Context Protocol: Advanced Topics](https://anthropic.skilljar.com/model-context-protocol-advanced-topics) | [`advanced_demos`](advanced_demos) | Five small demos, one for each topic |
+| [Introduction to Model Context Protocol](https://academy.claude.com/courses/introduction-to-model-context-protocol) | [Verify](https://academy.claude.com/verify/443a036c830c594c6829f8144a8dbaa6) | [`cli_project`](cli_project): a command-line chat app with its own MCP server and client |
+| [Model Context Protocol: Advanced topics](https://academy.claude.com/courses/model-context-protocol-advanced-topics) | [Verify](https://academy.claude.com/verify/bb732a16d4142776a2b9644abcf6f004) | [`advanced_demos`](advanced_demos): five small demos, one for each topic |
 
 ## Run it
 
