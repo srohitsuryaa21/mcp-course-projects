@@ -1,3 +1,5 @@
+<img src="demo/logo.svg" width="76" height="76" alt="">
+
 # MCP course projects
 
 **[Try the live demo](https://srohitsuryaa21.github.io/mcp-course-projects/)**
