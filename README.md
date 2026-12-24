@@ -1,5 +1,7 @@
 # MCP course projects
 
+**[Try the live demo](https://srohitsuryaa21.github.io/mcp-course-projects/)**
+
 Hands-on work for Anthropic's two Model Context Protocol (MCP) courses. MCP is a standard way to connect AI apps like Claude to outside tools and data.
 
 | Course | Certificate | Project |
